@@ -1,0 +1,48 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Format and Analyze",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                "-c",
+                "dart format --set-exit-if-changed lib && flutter analyze lib"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Code Format",
+            "type": "shell",
+            "command": "dart",
+            "args": [
+                "format",
+                "--set-exit-if-changed",
+                "lib"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Flutter Analyze",
+            "type": "shell",
+            "command": "flutter",
+            "args": [
+                "analyze",
+                "lib"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+    ]
+}

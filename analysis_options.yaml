@@ -1,0 +1,15 @@
+# include: package:flutter_lints/flutter.yaml
+
+# linter:
+#   rules:
+include: package:sizzle_lints/lints.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.chopper.dart"
+    - "**/*.freezed.dart"
+
+dart_code_metrics:
+  extends:
+    - package:sizzle_lints/dcm.yaml

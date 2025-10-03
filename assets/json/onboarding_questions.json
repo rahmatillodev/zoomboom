@@ -1,0 +1,86 @@
+
+[
+    {
+        "id":"0",
+        "question": "Let's get to know each other 👋 What should we call you?",
+        "options": ["First Name","Last Name"],
+        "isMultiSelect": false,
+        "isTextInput": true
+    },
+    {
+        "id":"1",
+        "question": "Which platforms do you create for?",
+        "options": [ "TikTok","Instagram Reels", "YouTube Shorts", "Snapchat", "Twitter(X)","Other"],
+        "isMultiSelect": true
+    },
+    {
+        "id":"2",
+        "question": "How long have you been creating content?", 
+        "options": [
+            "Just Starting (1-3months)",
+            "Getting Serious (3-12months)",
+            "Experienced (1+ year)"
+        ],
+        "isMultiSelect": false
+    },
+    {
+        "id":"3",
+        "question": "What’s the typical number of views on your recent videos?",
+        "options": [
+            "<100",
+            "100-500",
+            "500-1K",
+            "1K-10K",
+            "10K+"
+        ],
+        "isMultiSelect": false
+    },
+    {
+        "id":"4",
+        "question": "What’s your biggest struggle as a creator?",
+        "options": [
+            "Getting More Views",
+            "Getting More Likes",
+            "Getting More Comments",
+            "Getting More Followers",
+            "Getting More Sales"
+        ],
+        "isMultiSelect": true
+    },
+    {
+        "id":"5",
+        "question":"What type of videos do you create?",
+        "options":[
+            "Comedy & Entertainment",
+            "Dance & Music",
+            "Education",
+            "Beauty, fashion & lifestyle",
+            "Cooking & Food",
+            "Daily Life & Vlogs",
+            "Content creation",
+            "Other"
+        ],
+        "isMultiSelect": false
+    },
+    {
+        "id":"6",
+        "question":"Choose your gender:",
+        "options":[
+            "Male",
+            "Female"
+        ],
+        "isMultiSelect": false
+    },
+    {
+        "id":"7",
+        "question":"Choose your age group:",
+        "options":[
+            "12-17",
+            "18-24",
+            "25-34",
+            "35-49",
+            "50+"
+            ],
+        "isMultiSelect": false
+    }
+]

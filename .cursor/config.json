@@ -1,0 +1,30 @@
+{
+  "context": {
+    "files": [
+      "DEVELOPMENT.md"
+    ],
+    "directories": [
+      "lib"
+    ]
+  },
+  "chat": {
+    "systemPrompt": "You are a Flutter development assistant for the Infoseek project. You have access to the project's development guidelines and documentation. Always refer to the DEVELOPMENT.md and README.md files for project structure, conventions, and best practices. Follow the project's architecture patterns and coding standards as defined in the documentation.",
+    "memory": {
+      "enabled": true,
+      "maxTokens": 4000,
+      "files": [
+        "DEVELOPMENT.md"
+      ]
+    }
+  },
+  "compose": {
+    "systemPrompt": "You are a Flutter code generation assistant for the Infoseek project. Follow the project's architecture patterns and coding standards as defined in DEVELOPMENT.md and README.md. Generate code that adheres to the project's structure and conventions.",
+    "memory": {
+      "enabled": true,
+      "maxTokens": 4000,
+      "files": [
+        "DEVELOPMENT.md"
+      ]
+    }
+  }
+} 
